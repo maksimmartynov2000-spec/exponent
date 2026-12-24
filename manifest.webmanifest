@@ -1,8 +1,8 @@
 {
   "name": "Exponents",
   "short_name": "Exponents",
-  "description": "Тренажёр по степеням",
-  "lang": "ru",
+  "description": "Exponents practice",
+  "lang": "en",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
