@@ -31,7 +31,6 @@
     qWork: 'Вычислите', qSimplify: 'Упростите', qIndex: 'Запишите в виде степени', qPower: 'Запишите в виде степени с основанием {n}',
     qStandard: 'Запишите в стандартном виде', qOrdinary: 'Запишите в виде целого числа или десятичной дроби',
     xIndex: 'Ответ запишите в виде степени.', xStandard: 'Ответ запишите в стандартном виде.', sample: '{q}:', splash: 'Степени\u00a0· Корни\u00a0· Стандартный вид',
-    codeNoteCloud: 'Если облако недоступно, прогресс можно передать кодом: отправить репетитору или вставить на другом устройстве.'
   });
 
   var gb = {
@@ -59,7 +58,6 @@
     qWork: 'Work out', qSimplify: 'Simplify', qIndex: 'Write in index form', qPower: 'Write as a power of {n}',
     qStandard: 'Write in standard form', qOrdinary: 'Write as an ordinary number',
     xIndex: 'Give your answer in index form.', xStandard: 'Give your answer in standard form.', sample: '{q}:', splash: 'Powers · Roots · Standard form',
-    codeNoteCloud: 'If the cloud isn’t available, you can use a code instead: send it to your tutor or paste it on another device.'
   };
   L.add('en-GB', gb);
   L.add('en-US', gb);
@@ -110,7 +108,6 @@
     qWork: 'Berechne', qSimplify: 'Vereinfache', qIndex: 'Schreibe als Potenz', qPower: 'Schreibe als Potenz mit der Basis {n}',
     qStandard: 'Schreibe in wissenschaftlicher Schreibweise', qOrdinary: 'Schreibe ohne Zehnerpotenz',
     xIndex: 'Gib das Ergebnis als Potenz an.', xStandard: 'Gib das Ergebnis in wissenschaftlicher Schreibweise an.', sample: '{q}:', splash: 'Potenzen\u00a0· Wurzeln\u00a0· Wissenschaftliche\u00a0Schreibweise',
-    codeNoteCloud: 'Wenn die Cloud nicht erreichbar ist, kannst du deinen Fortschritt als Code weitergeben: an deine Lehrkraft senden oder auf einem anderen Gerät einfügen.'
   });
 
   L.add('fr', {
@@ -138,7 +135,6 @@
     qWork: 'Calcule', qSimplify: 'Simplifie', qIndex: 'Écris sous la forme d’une puissance', qPower: 'Écris sous la forme d’une puissance de {n}',
     qStandard: 'Écris en notation scientifique', qOrdinary: 'Donne l’écriture décimale',
     xIndex: 'Donne le résultat sous la forme d’une puissance.', xStandard: 'Donne le résultat en notation scientifique.', sample: '{q} :', splash: 'Puissances\u00a0· Racines\u00a0· Notation\u00a0scientifique',
-    codeNoteCloud: 'Si le cloud n’est pas disponible, tu peux transmettre ta progression avec un code : l’envoyer à ton prof ou le coller sur un autre appareil.'
   });
 
   L.add('es', {
@@ -166,7 +162,6 @@
     qWork: 'Calcula', qSimplify: 'Simplifica', qIndex: 'Escribe en forma de potencia', qPower: 'Escribe como potencia de base {n}',
     qStandard: 'Escribe en notación científica', qOrdinary: 'Escribe con todas sus cifras',
     xIndex: 'Da el resultado en forma de potencia.', xStandard: 'Da el resultado en notación científica.', sample: '{q}:', splash: 'Potencias\u00a0· Raíces\u00a0· Notación\u00a0científica',
-    codeNoteCloud: 'Si la nube no está disponible, puedes pasar tu progreso con un código: enviarlo a tu profe o pegarlo en otro dispositivo.'
   });
 
   L.add('zh', {
@@ -194,6 +189,5 @@
     qWork: '计算', qSimplify: '化简', qIndex: '写成幂的形式', qPower: '写成底数是 {n} 的幂',
     qStandard: '用科学记数法表示', qOrdinary: '写出原来的数',
     xIndex: '结果写成幂的形式。', xStandard: '结果用科学记数法表示。', sample: '{q}：', splash: '乘方 · 开方 · 科学记数法',
-    codeNoteCloud: '云端无法使用时，可以用代码传递进度：发给老师，或粘贴到另一台设备上。'
   });
 })(window.L10N);
